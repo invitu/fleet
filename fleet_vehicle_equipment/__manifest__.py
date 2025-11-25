@@ -9,7 +9,10 @@
     "website": "https://github.com/OCA/fleet",
     "license": "AGPL-3",
     "depends": ["fleet", "maintenance"],
-    "data": ["views/fleet_vehicle_views.xml"],
+    "data": [
+        "views/fleet_vehicle_views.xml",
+        "views/maintenance_equipment_views.xml",
+    ],
     "installable": True,
     "auto_install": False,
 }
